@@ -6,13 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/motorola/coful
 
 PRODUCT_COPY_FILES += \
-    vendor/motorola/coful/proprietary/vendor/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/NetworkStackResOverlay/NetworkStackResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/ServiceConnectivityResOverlay/ServiceConnectivityResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/ServiceConnectivityResOverlay/ServiceConnectivityResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/app/TetheringResOverlay/TetheringResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/app/TetheringResOverlay/TetheringResOverlay.apk \
     vendor/motorola/coful/proprietary/vendor/app/mcRegistry/020b0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020b0000000000000000000000000000.drbin \
     vendor/motorola/coful/proprietary/vendor/app/mcRegistry/020b0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020b0000000000000000000000000000.tlbin \
     vendor/motorola/coful/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.drbin \
@@ -216,7 +209,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/etc/AbnormalDisplayLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/AbnormalDisplayLog_dynamic.xml \
     vendor/motorola/coful/proprietary/vendor/etc/AudioLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/AudioLog_dynamic.xml \
     vendor/motorola/coful/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
-    vendor/motorola/coful/proprietary/vendor/etc/NOTICE.xml.gz:$(TARGET_COPY_OUT_VENDOR)/etc/NOTICE.xml.gz \
     vendor/motorola/coful/proprietary/vendor/etc/VideoLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/VideoLog_dynamic.xml \
     vendor/motorola/coful/proprietary/vendor/etc/ap_gain.bin:$(TARGET_COPY_OUT_VENDOR)/etc/ap_gain.bin \
     vendor/motorola/coful/proprietary/vendor/etc/ap_gain_mmul.bin:$(TARGET_COPY_OUT_VENDOR)/etc/ap_gain_mmul.bin \
@@ -1936,27 +1928,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/lib64/vendor.trustonic.tee.tui@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.trustonic.tee.tui@1.0.so \
     vendor/motorola/coful/proprietary/vendor/lib64/vendor.trustonic.tee@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.trustonic.tee@1.0.so \
     vendor/motorola/coful/proprietary/vendor/lib64/vendor.trustonic.tee@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.trustonic.tee@1.1.so \
-    vendor/motorola/coful/proprietary/vendor/odm/etc/NOTICE.xml.gz:$(TARGET_COPY_OUT_VENDOR)/odm/etc/NOTICE.xml.gz \
-    vendor/motorola/coful/proprietary/vendor/odm/etc/build.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build.prop \
     vendor/motorola/coful/proprietary/vendor/odm/etc/group:$(TARGET_COPY_OUT_VENDOR)/odm/etc/group \
     vendor/motorola/coful/proprietary/vendor/odm/etc/passwd:$(TARGET_COPY_OUT_VENDOR)/odm/etc/passwd \
     vendor/motorola/coful/proprietary/vendor/odm/etc/vintf/manifest_b.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_b.xml \
     vendor/motorola/coful/proprietary/vendor/odm/etc/vintf/manifest_d.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_d.xml \
-    vendor/motorola/coful/proprietary/vendor/overlay/CellbroadcastUIResOverlay/CellbroadcastUIResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/CellbroadcastUIResOverlay/CellbroadcastUIResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/FrameworkResOverlay/FrameworkResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/MotoFrameworkResOverlayDeviceConfigCorfuLite.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/MotoFrameworkResOverlayDeviceConfigCorfuLite.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/MotoFrameworkResOverlayGAButton.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/MotoFrameworkResOverlayGAButton.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/Settings__auto_generated_rro_vendor.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/Settings__auto_generated_rro_vendor.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/SetupWizardExt-rro-gabuttonRightTop.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SetupWizardExt-rro-gabuttonRightTop.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/SetupWizardExt__auto_generated_rro_vendor.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SetupWizardExt__auto_generated_rro_vendor.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/SystemUIWmShellResOverlay/SystemUIWmShellResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SystemUIWmShellResOverlay/SystemUIWmShellResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/SystemUI__auto_generated_rro_vendor.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SystemUI__auto_generated_rro_vendor.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/WifiResOverlay/WifiResOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/WifiResOverlay/WifiResOverlay.apk \
-    vendor/motorola/coful/proprietary/vendor/overlay/framework-res__auto_generated_rro_vendor.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/framework-res__auto_generated_rro_vendor.apk \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_00.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_00.png \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_01.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_01.png \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_02.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_02.png \
@@ -1969,6 +1944,4 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/usr/keylayout/ReadyForAirRemote_Consumer_Control.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/ReadyForAirRemote_Consumer_Control.kl \
     vendor/motorola/coful/proprietary/vendor/usr/keylayout/ReadyForAirRemote_Keyboard.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/ReadyForAirRemote_Keyboard.kl \
     vendor/motorola/coful/proprietary/vendor/usr/keylayout/ff_key.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/ff_key.kl \
-    vendor/motorola/coful/proprietary/vendor/usr/keylayout/uinput-fpsensor.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpsensor.kl \
-    vendor/motorola/coful/proprietary/vendor/vendor_dlkm/etc/NOTICE.xml.gz:$(TARGET_COPY_OUT_VENDOR)/vendor_dlkm/etc/NOTICE.xml.gz \
-    vendor/motorola/coful/proprietary/vendor/vendor_dlkm/etc/build.prop:$(TARGET_COPY_OUT_VENDOR)/vendor_dlkm/etc/build.prop
+    vendor/motorola/coful/proprietary/vendor/usr/keylayout/uinput-fpsensor.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpsensor.kl
