@@ -1930,8 +1930,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/lib64/vendor.trustonic.tee@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.trustonic.tee@1.1.so \
     vendor/motorola/coful/proprietary/vendor/odm/etc/group:$(TARGET_COPY_OUT_VENDOR)/odm/etc/group \
     vendor/motorola/coful/proprietary/vendor/odm/etc/passwd:$(TARGET_COPY_OUT_VENDOR)/odm/etc/passwd \
-    vendor/motorola/coful/proprietary/vendor/odm/etc/vintf/manifest_b.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_b.xml \
-    vendor/motorola/coful/proprietary/vendor/odm/etc/vintf/manifest_d.xml:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_d.xml \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_00.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_00.png \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_01.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_01.png \
     vendor/motorola/coful/proprietary/vendor/res/images/lcd_test_02.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_02.png \
