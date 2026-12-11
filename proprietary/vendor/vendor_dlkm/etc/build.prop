@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.vendor_dlkm.brand=motorola
+ro.product.vendor_dlkm.device=coful
+ro.product.vendor_dlkm.manufacturer=motorola
+ro.product.vendor_dlkm.model=moto g31
+ro.product.vendor_dlkm.name=coful_g
+ro.vendor_dlkm.build.date=Mon Nov 27 01:32:43 CST 2023
+ro.vendor_dlkm.build.date.utc=1701070363
+ro.vendor_dlkm.build.fingerprint=motorola/coful_g/coful:12/S3RWBS32.125-29-2-4-3/3c754f:user/release-keys
+ro.vendor_dlkm.build.id=S3RWBS32.125-29-2-4-3
+ro.vendor_dlkm.build.tags=release-keys
+ro.vendor_dlkm.build.type=user
+ro.vendor_dlkm.build.version.incremental=3c754f
+ro.vendor_dlkm.build.version.release=12
+ro.vendor_dlkm.build.version.release_or_codename=12
+ro.vendor_dlkm.build.version.sdk=31
+# Auto-added by post_process_props.py
+persist.sys.usb.config=none
+# end of file
+
