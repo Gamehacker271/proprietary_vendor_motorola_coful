@@ -1945,9 +1945,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/lib64/mt6768/libpq_prot.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpq_prot.so \
     vendor/motorola/coful/proprietary/vendor/lib/hw/libMcGatekeeper.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gatekeeper.trustonic.so \
     vendor/motorola/coful/proprietary/vendor/lib64/hw/libMcGatekeeper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gatekeeper.trustonic.so \
-    vendor/motorola/coful/proprietary/system_ext/etc/permissions/com.dolby.daxservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.dolby.daxservice.xml \
-    vendor/motorola/coful/proprietary/system/etc/permissions/com.motorola.dolby.dolbyui.dax3.features.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.dolby.dolbyui.dax3.features.xml \
-    vendor/motorola/coful/proprietary/system/etc/sysconfig/hiddenapi-whitelist-com.motorola.dolby.dolbyui.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/hiddenapi-whitelist-com.motorola.dolby.dolbyui.xml \
     vendor/motorola/coful/proprietary/system/framework/mediatek-ims-oem-plugin.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/mediatek-ims-oem-plugin.jar \
     vendor/motorola/coful/proprietary/system/framework/com.mediatek.ims.rcsua.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.mediatek.ims.rcsua.jar \
     vendor/motorola/coful/proprietary/system/framework/moto-ims-ext.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/moto-ims-ext.jar \
@@ -1957,8 +1954,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/system/etc/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml
 
 PRODUCT_PACKAGES += \
-    daxService \
-    MotoDolbyDax3 \
     ImsService \
     mediatek-common \
     mediatek-framework \
