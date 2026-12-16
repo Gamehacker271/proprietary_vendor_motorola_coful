@@ -26,3 +26,32 @@ android_app_import {
 		enabled: false,
 	},
 }
+
+android_app_import {
+	name: "ImsService",
+	owner: "motorola",
+	apk: "proprietary/system/priv-app/ImsService/ImsService.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+dex_import {
+	name: "mediatek-common",
+	owner: "motorola",
+	jars: ["proprietary/system/framework/mediatek-common.jar"],
+}
+
+dex_import {
+	name: "mediatek-framework",
+	owner: "motorola",
+	jars: ["proprietary/system/framework/mediatek-framework.jar"],
+}
+
+dex_import {
+	name: "mediatek-ims-base",
+	owner: "motorola",
+	jars: ["proprietary/system/framework/mediatek-ims-base.jar"],
+}
