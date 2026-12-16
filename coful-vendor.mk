@@ -1951,7 +1951,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/system/framework/moto-telephony.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/moto-telephony.jar \
     vendor/motorola/coful/proprietary/system/etc/permissions/com.mediatek.ims.rcsua.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.mediatek.ims.rcsua.xml \
     vendor/motorola/coful/proprietary/system/etc/permissions/moto-ims-ext.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-ims-ext.xml \
-    vendor/motorola/coful/proprietary/system/etc/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml
+    vendor/motorola/coful/proprietary/system/etc/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml \
+    vendor/motorola/coful/proprietary/system/lib64/libfmjni.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libfmjni.so
 
 PRODUCT_PACKAGES += \
     ImsService \
