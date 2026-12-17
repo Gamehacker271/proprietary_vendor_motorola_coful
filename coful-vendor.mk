@@ -1952,7 +1952,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/system/etc/permissions/com.mediatek.ims.rcsua.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.mediatek.ims.rcsua.xml \
     vendor/motorola/coful/proprietary/system/etc/permissions/moto-ims-ext.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-ims-ext.xml \
     vendor/motorola/coful/proprietary/system/etc/permissions/moto-telephony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-telephony.xml \
-    vendor/motorola/coful/proprietary/system/lib64/libfmjni.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libfmjni.so \
     vendor/motorola/coful/proprietary/system/lib64/libhidltransport.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libhidltransport.so \
     vendor/motorola/coful/proprietary/system/lib64/libmtk_vt_wrapper.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libmtk_vt_wrapper.so \
     vendor/motorola/coful/proprietary/system/lib64/libvcodec_cap.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libvcodec_cap.so \
@@ -1972,6 +1971,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     ImsService \
+    libfmjni \
     mediatek-common \
     mediatek-framework \
     mediatek-ims-base \
