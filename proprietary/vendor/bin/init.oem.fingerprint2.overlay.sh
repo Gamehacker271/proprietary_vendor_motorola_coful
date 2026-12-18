@@ -122,7 +122,8 @@ fi
 done
     log "error: HAL fail"
     setprop $prop_persist_fps $FPS_VENDOR_NONE
-    echo $FPS_VENDOR_NONE > $persist_fps_id
+    # Do not reset persist vendor_id to none; keep last known sensor ID to avoid re-probing SPI5
+    # echo $FPS_VENDOR_NONE > $persist_fps_id
 
     log "- done"
     return 1
