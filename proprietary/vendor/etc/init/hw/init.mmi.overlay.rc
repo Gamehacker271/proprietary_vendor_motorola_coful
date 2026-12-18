@@ -2,6 +2,7 @@ on early-init
    insmod /vendor/lib/modules/sensors_class.ko
    insmod /vendor/lib/modules/bq2597x_mmi.ko
    insmod /vendor/lib/modules/fs16xx_dlkm.ko
+   insmod /vendor/lib/modules/fpsensor_mtk_spi.ko
 
    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules exfat.ko abov_sar_mmi_overlay_7ch.ko aw9610x.ko mmi_parallel_charger.ko focaltech_mtk_v2_mmi.ko goodix_mtk_gtx8_mmi.ko goodix_mtk_gtx8_ts_tools_mmi.ko goodix_mtk_gtx8_gesture_mmi.ko
 
