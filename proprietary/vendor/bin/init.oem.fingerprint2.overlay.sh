@@ -54,6 +54,12 @@ fi
 for i in $(seq 1 2)
 do
 
+if [ $fps == $FPS_VENDOR_CHIPONE ] && [ "$(getprop init.svc.chipone_fp_hal)" == "running" ] && [ "$(getprop $prop_fps_status)" == "$FPS_STATUS_OK" ]; then
+    log "chipone_fp_hal already running and ok"
+    setprop $prop_persist_fps $fps
+    return 0
+fi
+
 setprop $prop_fps_status $FPS_STATUS_NONE
 #if [ $fps == $FPS_VENDOR_GOODIX ]; then
 #    log "start goodix hal"
@@ -63,6 +69,7 @@ if [ $fps == $FPS_VENDOR_FOCAL ]; then
     start focal_hal
 else
     log "start fpsensor_hal"
+    stop chipone_fp_hal
     start chipone_fp_hal
 fi
 
