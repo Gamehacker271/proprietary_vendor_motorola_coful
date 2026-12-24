@@ -17,12 +17,6 @@ android_app_import {
 }
 
 dex_import {
-	name: "mediatek-common",
-	owner: "motorola",
-	jars: ["proprietary/system/framework/mediatek-common.jar"],
-}
-
-dex_import {
 	name: "mediatek-framework",
 	owner: "motorola",
 	jars: ["proprietary/system/framework/mediatek-framework.jar"],

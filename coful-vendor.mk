@@ -797,7 +797,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     ImsService \
-    mediatek-common \
     mediatek-framework \
     mediatek-ims-base \
     MotoDolbyDax3 \
