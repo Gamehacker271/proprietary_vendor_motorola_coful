@@ -179,27 +179,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_android.hardware.audio.common@5.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.audio.common@5.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.audio.common@5.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.audio.common@5.0",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_android.hardware.audio.common@6.0",
 	owner: "motorola",
 	strip: {
@@ -558,27 +537,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_android.hardware.bluetooth.audio@2.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.bluetooth.audio@2.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.bluetooth.audio@2.0",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_android.hardware.bluetooth.audio@2.0-impl",
 	owner: "motorola",
 	strip: {
@@ -598,69 +556,6 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 	stem: "android.hardware.bluetooth.audio@2.0-impl",
 	relative_install_path: "hw",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.bluetooth.audio@2.1",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.bluetooth.audio@2.1.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.1.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.bluetooth.audio@2.1",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.bluetooth@1.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.bluetooth@1.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth@1.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.bluetooth@1.0",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.bluetooth@1.1",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.bluetooth@1.1.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.bluetooth@1.1.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.bluetooth@1.1",
 }
 
 cc_prebuilt_library_shared {
@@ -686,27 +581,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_android.hardware.boot@1.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.boot@1.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.boot@1.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.boot@1.0",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_android.hardware.boot@1.0-impl-1.2-mtkimpl",
 	owner: "motorola",
 	strip: {
@@ -726,48 +600,6 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 	stem: "android.hardware.boot@1.0-impl-1.2-mtkimpl",
 	relative_install_path: "hw",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.boot@1.1",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.boot@1.1.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.boot@1.1.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.boot@1.1",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.boot@1.2",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.boot@1.2.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.boot@1.2.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.boot@1.2",
 }
 
 cc_prebuilt_library_shared {
@@ -1434,69 +1266,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_android.hardware.health@1.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.health@1.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.health@1.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.health@1.0",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.health@2.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.health@2.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.health@2.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.health@2.0",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.health@2.1",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.health@2.1.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.health@2.1.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.health@2.1",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_android.hardware.keymaster@3.0",
 	owner: "motorola",
 	strip: {
@@ -1876,48 +1645,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "android.hardware.radio.config@1.3",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.radio@1.0",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.radio@1.0.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.radio@1.0.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.radio@1.0",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_android.hardware.radio@1.1",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/android.hardware.radio@1.1.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.hardware.radio@1.1.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "android.hardware.radio@1.1",
 }
 
 cc_prebuilt_library_shared {
@@ -2825,28 +2552,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_audio.primary.default",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/hw/audio.primary.default.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/audio.primary.default.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "audio.primary.default",
-	relative_install_path: "hw",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_audio.primary.mt6768",
 	owner: "motorola",
 	strip: {
@@ -3143,28 +2848,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "gps.default",
-	relative_install_path: "hw",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_gralloc.default",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/hw/gralloc.default.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/gralloc.default.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "gralloc.default",
 	relative_install_path: "hw",
 }
 
@@ -4322,27 +4005,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libalsautils",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libalsautils.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libalsautils.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libalsautils",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libapmonitor_vendor",
 	owner: "motorola",
 	strip: {
@@ -4802,28 +4464,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libaudiopreprocessing",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libaudiopreprocessing.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libaudiopreprocessing.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libaudiopreprocessing",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libaudiopreprocessing_mtk",
 	owner: "motorola",
 	strip: {
@@ -4966,24 +4606,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libbessound_hd_mtk_vendor",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libbinderdebug",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libbinderdebug.so"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libbinderdebug",
 }
 
 cc_prebuilt_library_shared {
@@ -5152,28 +4774,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libbt-vendor",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libbundlewrapper",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libbundlewrapper.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libbundlewrapper.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libbundlewrapper",
-	relative_install_path: "soundfx",
 }
 
 cc_prebuilt_library_shared {
@@ -6059,28 +5659,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libclearkeycasplugin",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/mediacas/libclearkeycasplugin.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libclearkeycasplugin",
-	relative_install_path: "mediacas",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libcmdl",
 	owner: "motorola",
 	strip: {
@@ -6733,28 +6311,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libdownmix",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libdownmix.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libdownmix.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libdownmix",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libdpframework",
 	owner: "motorola",
 	strip: {
@@ -6840,28 +6396,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libdrmclearkeyplugin",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libdrmclearkeyplugin",
-	relative_install_path: "mediadrm",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libdynamiclog",
 	owner: "motorola",
 	strip: {
@@ -6883,28 +6417,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libdynproc",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libdynproc.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libdynproc.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libdynproc",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libeffecthal.base",
 	owner: "motorola",
 	strip: {
@@ -6920,70 +6432,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libeffecthal.base",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libeffectproxy",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libeffectproxy.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libeffectproxy.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libeffectproxy",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libeffects",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libeffects.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libeffects.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libeffects",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libeffectsconfig",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libeffectsconfig.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libeffectsconfig.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libeffectsconfig",
 }
 
 cc_prebuilt_library_shared {
@@ -7203,27 +6651,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libfile_op",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libflatbuffers-cpp",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libflatbuffers-cpp.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libflatbuffers-cpp.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libflatbuffers-cpp",
 }
 
 cc_prebuilt_library_shared {
@@ -7563,28 +6990,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libh264enc_sa.ca7",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libhapticgenerator",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libhapticgenerator.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libhapticgenerator.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libhapticgenerator",
-	relative_install_path: "soundfx",
 }
 
 cc_prebuilt_library_shared {
@@ -8161,24 +7566,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libkeystore-engine-wifi-hidl",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libkeystore-engine-wifi-hidl",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libkeystore-wifi-hidl",
 	owner: "motorola",
 	strip: {
@@ -8254,28 +7641,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "libladder",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libldnhncr",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libldnhncr.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libldnhncr.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libldnhncr",
-	relative_install_path: "soundfx",
 }
 
 cc_prebuilt_library_shared {
@@ -10274,27 +9639,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libnbaio_mono",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libnbaio_mono.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libnbaio_mono.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libnbaio_mono",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libneuroeara",
 	owner: "motorola",
 	strip: {
@@ -10987,49 +10331,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libreference-ril",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libreference-ril.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libreference-ril.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libreference-ril",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_libreverbwrapper",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libreverbwrapper.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libreverbwrapper.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libreverbwrapper",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_librgbwlightsensor",
 	owner: "motorola",
 	strip: {
@@ -11051,27 +10352,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libril",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libril.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libril.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libril",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_librilfusion",
 	owner: "motorola",
 	strip: {
@@ -11087,27 +10367,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "librilfusion",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_librilutils",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/librilutils.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/librilutils.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "librilutils",
 }
 
 cc_prebuilt_library_shared {
@@ -12562,28 +11821,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "coful_libvisualizer",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/soundfx/libvisualizer.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/soundfx/libvisualizer.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "libvisualizer",
-	relative_install_path: "soundfx",
-}
-
-cc_prebuilt_library_shared {
 	name: "coful_libvolte_core_shr",
 	owner: "motorola",
 	strip: {
@@ -12945,28 +12182,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "lights.mt6768",
-	relative_install_path: "hw",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_local_time.default",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/hw/local_time.default.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/local_time.default.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "local_time.default",
 	relative_install_path: "hw",
 }
 
@@ -13472,28 +12687,6 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "nwk_opt_imp",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_power.default",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/hw/power.default.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/power.default.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "power.default",
-	relative_install_path: "hw",
 }
 
 cc_prebuilt_library_shared {
@@ -15085,26 +14278,4 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 	stem: "vendor.trustonic.tee@1.1",
-}
-
-cc_prebuilt_library_shared {
-	name: "coful_vibrator.default",
-	owner: "motorola",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/hw/vibrator.default.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/vibrator.default.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-	stem: "vibrator.default",
-	relative_install_path: "hw",
 }

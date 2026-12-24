@@ -812,7 +812,6 @@ PRODUCT_PACKAGES += \
     coful_VP9SecureVdecCA \
     coful_android.frameworks.sensorservice@1.0 \
     coful_android.hardware.audio.common-util \
-    coful_android.hardware.audio.common@5.0 \
     coful_android.hardware.audio.common@6.0 \
     coful_android.hardware.audio.common@6.0-util \
     coful_android.hardware.audio.common@7.0 \
@@ -830,16 +829,9 @@ PRODUCT_PACKAGES += \
     coful_android.hardware.audio@7.0-impl-mediatek \
     coful_android.hardware.audio@7.0-util \
     coful_android.hardware.biometrics.fingerprint@2.1 \
-    coful_android.hardware.bluetooth.audio@2.0 \
     coful_android.hardware.bluetooth.audio@2.0-impl \
-    coful_android.hardware.bluetooth.audio@2.1 \
-    coful_android.hardware.bluetooth@1.0 \
-    coful_android.hardware.bluetooth@1.1 \
     coful_android.hardware.bluetooth@1.1-impl-mediatek \
-    coful_android.hardware.boot@1.0 \
     coful_android.hardware.boot@1.0-impl-1.2-mtkimpl \
-    coful_android.hardware.boot@1.1 \
-    coful_android.hardware.boot@1.2 \
     coful_android.hardware.camera.common@1.0 \
     coful_android.hardware.camera.device@1.0 \
     coful_android.hardware.camera.device@3.2 \
@@ -875,9 +867,6 @@ PRODUCT_PACKAGES += \
     coful_android.hardware.graphics.composer@2.1 \
     coful_android.hardware.graphics.composer@2.1-resources \
     coful_android.hardware.graphics.mapper@4.0-impl-mediatek \
-    coful_android.hardware.health@1.0 \
-    coful_android.hardware.health@2.0 \
-    coful_android.hardware.health@2.1 \
     coful_android.hardware.keymaster@3.0 \
     coful_android.hardware.keymaster@4.0 \
     coful_android.hardware.keymaster@4.1 \
@@ -898,8 +887,6 @@ PRODUCT_PACKAGES += \
     coful_android.hardware.radio.config@1.1 \
     coful_android.hardware.radio.config@1.2 \
     coful_android.hardware.radio.config@1.3 \
-    coful_android.hardware.radio@1.0 \
-    coful_android.hardware.radio@1.1 \
     coful_android.hardware.radio@1.2 \
     coful_android.hardware.radio@1.3 \
     coful_android.hardware.radio@1.4 \
@@ -948,7 +935,6 @@ PRODUCT_PACKAGES += \
     coful_android.hidl.allocator@1.0 \
     coful_android.system.wifi.keystore@1.0 \
     coful_arm.graphics-V1-ndk_platform \
-    coful_audio.primary.default \
     coful_audio.primary.mt6768 \
     coful_audio.r_submix.mt6768 \
     coful_audio_common-aidl-cpp \
@@ -963,7 +949,6 @@ PRODUCT_PACKAGES += \
     coful_framework-permission-aidl-cpp \
     coful_gatekeeper.trustonic \
     coful_gps.default \
-    coful_gralloc.default \
     coful_hwcomposer.mt6768 \
     coful_kmsetkey.trustonic \
     coful_lbs_hidl_service-impl \
@@ -1023,7 +1008,6 @@ PRODUCT_PACKAGES += \
     coful_libacdk \
     coful_libadropbox \
     coful_libaedv \
-    coful_libalsautils \
     coful_libapmonitor_vendor \
     coful_libappgamepq \
     coful_libapu_mdw \
@@ -1046,7 +1030,6 @@ PRODUCT_PACKAGES += \
     coful_libaudiofmtconv \
     coful_libaudiofoundation \
     coful_libaudioloudc \
-    coful_libaudiopreprocessing \
     coful_libaudiopreprocessing_mtk \
     coful_libaudioprimarydevicehalifclient \
     coful_libaudiotoolkit_vendor \
@@ -1054,7 +1037,6 @@ PRODUCT_PACKAGES += \
     coful_libavservices_minijail \
     coful_libavservices_minijail_vendor \
     coful_libbessound_hd_mtk_vendor \
-    coful_libbinderdebug \
     coful_libblisrc32_vendor \
     coful_libbluetooth_audio_session_mediatek \
     coful_libbluetooth_hw_test \
@@ -1063,7 +1045,6 @@ PRODUCT_PACKAGES += \
     coful_libbluetooth_relayer \
     coful_libbluetoothem_mtk \
     coful_libbt-vendor \
-    coful_libbundlewrapper \
     coful_libbwc \
     coful_libcam.chdr \
     coful_libcam.feature_utils \
@@ -1112,7 +1093,6 @@ PRODUCT_PACKAGES += \
     coful_libcarrierconfig \
     coful_libccci_util \
     coful_libcharon-ss \
-    coful_libclearkeycasplugin \
     coful_libcmdl \
     coful_libcmdl_ndk.mtk.vndk \
     coful_libcodec2_hidl@1.0 \
@@ -1145,18 +1125,12 @@ PRODUCT_PACKAGES += \
     coful_libdlbdsservice \
     coful_libdlbpreg \
     coful_libdlbvol \
-    coful_libdownmix \
     coful_libdpframework \
     coful_libdpframework_mt6768 \
     coful_libdre \
     coful_libdrm \
-    coful_libdrmclearkeyplugin \
     coful_libdynamiclog \
-    coful_libdynproc \
     coful_libeffecthal.base \
-    coful_libeffectproxy \
-    coful_libeffects \
-    coful_libeffectsconfig \
     coful_libfeature.face \
     coful_libfeature.stereo.provider \
     coful_libfeature.vsdof.hal \
@@ -1169,7 +1143,6 @@ PRODUCT_PACKAGES += \
     coful_libfft_vendor \
     coful_libfgauge_gm30 \
     coful_libfile_op \
-    coful_libflatbuffers-cpp \
     coful_libforkexecwrap \
     coful_libformatter \
     coful_libfp_ext_svc2 \
@@ -1187,7 +1160,6 @@ PRODUCT_PACKAGES += \
     coful_libh264dec_sd.ca7 \
     coful_libh264dec_se.ca7 \
     coful_libh264enc_sa.ca7 \
-    coful_libhapticgenerator \
     coful_libhdrvideo \
     coful_libheichal \
     coful_libhevce_sb.ca7.android \
@@ -1217,12 +1189,10 @@ PRODUCT_PACKAGES += \
     coful_libkeymaster4support \
     coful_libkeymaster_messages \
     coful_libkeymaster_portable \
-    coful_libkeystore-engine-wifi-hidl \
     coful_libkeystore-wifi-hidl \
     coful_libkmsetkey \
     coful_libksensor \
     coful_libladder \
-    coful_libldnhncr \
     coful_liblog_vendor \
     coful_liblowlight_ai_portrait.arcsoft \
     coful_liblpcnr \
@@ -1329,7 +1299,6 @@ PRODUCT_PACKAGES += \
     coful_libmtksysutils \
     coful_libmtktinyxml \
     coful_libmtkutils \
-    coful_libnbaio_mono \
     coful_libneuroeara \
     coful_libneuron_adapter \
     coful_libneuron_platform \
@@ -1364,12 +1333,8 @@ PRODUCT_PACKAGES += \
     coful_libratconfig \
     coful_librcs_interface \
     coful_librcs_volte_core \
-    coful_libreference-ril \
-    coful_libreverbwrapper \
     coful_librgbwlightsensor \
-    coful_libril \
     coful_librilfusion \
-    coful_librilutils \
     coful_librt_extamp_intf \
     coful_libruy \
     coful_libsensor_custom \
@@ -1445,7 +1410,6 @@ PRODUCT_PACKAGES += \
     coful_libvia-ril \
     coful_libviamipc-ril \
     coful_libvibrator \
-    coful_libvisualizer \
     coful_libvolte_core_shr \
     coful_libvolte_xdmc_shr \
     coful_libvorbisidec \
@@ -1465,7 +1429,6 @@ PRODUCT_PACKAGES += \
     coful_libwvhidl \
     coful_libz_stable \
     coful_lights.mt6768 \
-    coful_local_time.default \
     coful_memtrack.default \
     coful_meta_wifi_data \
     coful_mot_coful_gc02m1_tsp_IdxMgr \
@@ -1492,7 +1455,6 @@ PRODUCT_PACKAGES += \
     coful_motorola.hardware.wifi.supplicant@1.0_vendor \
     coful_motrilutils \
     coful_nwk_opt_imp \
-    coful_power.default \
     coful_sensors.moto \
     coful_sensors.mt6768 \
     coful_shared-file-region-aidl-cpp \
@@ -1571,5 +1533,4 @@ PRODUCT_PACKAGES += \
     coful_vendor.mediatek.hardware.videotelephony@1.0-impl \
     coful_vendor.trustonic.tee.tui@1.0 \
     coful_vendor.trustonic.tee@1.0 \
-    coful_vendor.trustonic.tee@1.1 \
-    coful_vibrator.default
+    coful_vendor.trustonic.tee@1.1
