@@ -1093,7 +1093,6 @@ PRODUCT_PACKAGES += \
     coful_lib64_libcharon-ss \
     coful_lib64_libcmdl \
     coful_lib64_libcmdl_ndk.mtk.vndk \
-    coful_lib64_libcodec2_hidl_plugin \
     coful_lib64_libcodec2_mtk_c2store \
     coful_lib64_libcodec2_mtk_vdec \
     coful_lib64_libcodec2_mtk_venc \
@@ -1613,7 +1612,6 @@ PRODUCT_PACKAGES += \
     coful_lib_libccci_util \
     coful_lib_libcmdl \
     coful_lib_libcmdl_ndk.mtk.vndk \
-    coful_lib_libcodec2_hidl_plugin \
     coful_lib_libcodec2_mtk_c2store \
     coful_lib_libcodec2_mtk_vdec \
     coful_lib_libcodec2_mtk_venc \
