@@ -838,10 +838,6 @@ PRODUCT_PACKAGES += \
     coful_android.hardware.camera.provider@2.5 \
     coful_android.hardware.camera.provider@2.6 \
     coful_android.hardware.camera.provider@2.6-impl-mediatek \
-    coful_android.hardware.cas.native@1.0 \
-    coful_android.hardware.cas@1.0 \
-    coful_android.hardware.cas@1.1 \
-    coful_android.hardware.cas@1.2 \
     coful_android.hardware.drm@1.0 \
     coful_android.hardware.drm@1.1 \
     coful_android.hardware.drm@1.2 \
@@ -1029,7 +1025,6 @@ PRODUCT_PACKAGES += \
     coful_libaudioprimarydevicehalifclient \
     coful_libaudiotoolkit_vendor \
     coful_libaurisysdemo \
-    coful_libavservices_minijail \
     coful_libavservices_minijail_vendor \
     coful_libbessound_hd_mtk_vendor \
     coful_libblisrc32_vendor \
