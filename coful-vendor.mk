@@ -1417,6 +1417,7 @@ PRODUCT_PACKAGES += \
     coful_libvpx \
     coful_libvt_custom \
     coful_libwapi \
+    coful_libwifi-hal \
     coful_libwifitest \
     coful_libwo \
     coful_libwpa_client \

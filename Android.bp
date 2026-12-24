@@ -12009,6 +12009,24 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+	name: "coful_libwifi-hal",
+	owner: "motorola",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+	stem: "libwifi-hal",
+}
+
+cc_prebuilt_library_shared {
 	name: "coful_libwifitest",
 	owner: "motorola",
 	strip: {
