@@ -1324,7 +1324,6 @@ PRODUCT_PACKAGES += \
     coful_lib64_libspeech_enh_lib \
     coful_lib64_libspeechparser_vendor \
     coful_lib64_libssl-mdapp \
-    coful_lib64_libstagefright_bufferpool@2.0.1 \
     coful_lib64_libstagefrighthw \
     coful_lib64_libstereoinfoaccessor_vsdof \
     coful_lib64_libstorage_otp \
@@ -1740,7 +1739,6 @@ PRODUCT_PACKAGES += \
     coful_lib_libspeechparser_vendor \
     coful_lib_libssl-mdapp \
     coful_lib_libstagefright_amrnb_common \
-    coful_lib_libstagefright_bufferpool@2.0.1 \
     coful_lib_libstagefright_enc_common \
     coful_lib_libstagefright_flacdec \
     coful_lib_libstagefright_soft_aacdec \
