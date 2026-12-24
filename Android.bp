@@ -2734,33 +2734,6 @@ prebuilt_renderscript_bitcode {
 }
 
 prebuilt_renderscript_bitcode {
-	name: "coful_lib64_libcodec2_hidl@1.0",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "64",
-	src: "proprietary/vendor/lib64/libcodec2_hidl@1.0.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib64_libcodec2_hidl@1.1",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "64",
-	src: "proprietary/vendor/lib64/libcodec2_hidl@1.1.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib64_libcodec2_hidl@1.2",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "64",
-	src: "proprietary/vendor/lib64/libcodec2_hidl@1.2.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
 	name: "coful_lib64_libcodec2_hidl_plugin",
 	owner: "motorola",
 	soc_specific: true,
@@ -7493,33 +7466,6 @@ prebuilt_renderscript_bitcode {
 	soc_specific: true,
 	compile_multilib: "32",
 	src: "proprietary/vendor/lib/libcmdl_ndk.mtk.vndk.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib_libcodec2_hidl@1.0",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "32",
-	src: "proprietary/vendor/lib/libcodec2_hidl@1.0.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib_libcodec2_hidl@1.1",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "32",
-	src: "proprietary/vendor/lib/libcodec2_hidl@1.1.so",
-	filename_from_src: true,
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib_libcodec2_hidl@1.2",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "32",
-	src: "proprietary/vendor/lib/libcodec2_hidl@1.2.so",
 	filename_from_src: true,
 }
 
