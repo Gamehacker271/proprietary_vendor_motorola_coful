@@ -801,7 +801,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     ImsService \
-    libfmjni \
     mediatek-common \
     mediatek-framework \
     mediatek-ims-base \
