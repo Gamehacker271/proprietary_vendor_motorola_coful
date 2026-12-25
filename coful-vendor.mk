@@ -112,7 +112,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/bin/hw/com.motorola.hardware.display.panel@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/com.motorola.hardware.display.panel@1.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/motorola.hardware.camera.imgtuner@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/motorola.hardware.camera.imgtuner@1.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/motorola.hardware.fdrcontrol@1.2-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/motorola.hardware.fdrcontrol@1.2-service \
-    vendor/motorola/coful/proprietary/vendor/bin/hw/motorola.hardware.health@2.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/motorola.hardware.health@2.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/motorola.hardware.input@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/motorola.hardware.input@1.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/motorola.hardware.sensorscalibrate@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/motorola.hardware.sensorscalibrate@1.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/mtkfusionrild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mtkfusionrild \
@@ -452,7 +451,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/etc/init/lights-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-mtk-default.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/motorola.hardware.camera.imgtuner@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.camera.imgtuner@1.0-service.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc \
-    vendor/motorola/coful/proprietary/vendor/etc/init/motorola.hardware.health@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health@2.0-service.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/motorola.hardware.input@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.input@1.0-service.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/motorola.hardware.sensorscalibrate@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.sensorscalibrate@1.0-service.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
