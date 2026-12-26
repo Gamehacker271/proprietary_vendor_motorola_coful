@@ -1214,16 +1214,6 @@ prebuilt_renderscript_bitcode {
 }
 
 prebuilt_renderscript_bitcode {
-	name: "coful_lib64_hw_android.hardware.memtrack@1.0-impl",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "64",
-	src: "proprietary/vendor/lib64/hw/android.hardware.memtrack@1.0-impl.so",
-	filename_from_src: true,
-	relative_install_path: "hw",
-}
-
-prebuilt_renderscript_bitcode {
 	name: "coful_lib64_hw_android.hardware.renderscript@1.0-impl",
 	owner: "motorola",
 	soc_specific: true,
@@ -1399,16 +1389,6 @@ prebuilt_renderscript_bitcode {
 	soc_specific: true,
 	compile_multilib: "64",
 	src: "proprietary/vendor/lib64/hw/lights.mt6768.so",
-	filename_from_src: true,
-	relative_install_path: "hw",
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib64_hw_memtrack.default",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "64",
-	src: "proprietary/vendor/lib64/hw/memtrack.default.so",
 	filename_from_src: true,
 	relative_install_path: "hw",
 }
@@ -6586,16 +6566,6 @@ prebuilt_renderscript_bitcode {
 }
 
 prebuilt_renderscript_bitcode {
-	name: "coful_lib_hw_android.hardware.memtrack@1.0-impl",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "32",
-	src: "proprietary/vendor/lib/hw/android.hardware.memtrack@1.0-impl.so",
-	filename_from_src: true,
-	relative_install_path: "hw",
-}
-
-prebuilt_renderscript_bitcode {
 	name: "coful_lib_hw_android.hardware.renderscript@1.0-impl",
 	owner: "motorola",
 	soc_specific: true,
@@ -6741,16 +6711,6 @@ prebuilt_renderscript_bitcode {
 	soc_specific: true,
 	compile_multilib: "32",
 	src: "proprietary/vendor/lib/hw/lights.mt6768.so",
-	filename_from_src: true,
-	relative_install_path: "hw",
-}
-
-prebuilt_renderscript_bitcode {
-	name: "coful_lib_hw_memtrack.default",
-	owner: "motorola",
-	soc_specific: true,
-	compile_multilib: "32",
-	src: "proprietary/vendor/lib/hw/memtrack.default.so",
 	filename_from_src: true,
 	relative_install_path: "hw",
 }

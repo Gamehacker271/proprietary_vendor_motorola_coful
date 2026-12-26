@@ -99,7 +99,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.c2@1.2-mediatek \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.c2@1.2-mediatek-64b \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.media.omx@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.omx@1.0-service \
-    vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.memtrack@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.memtrack@1.0-service \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.secure_element@1.2-service-mediatek \
     vendor/motorola/coful/proprietary/vendor/bin/hw/android.hardware.sensors@2.0-service.multihal-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.sensors@2.0-service.multihal-mediatek \
@@ -390,7 +389,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service.trustonic.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.media.omx@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.omx@1.0-service.rc \
-    vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.memtrack@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.memtrack@1.0-service.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/motorola/coful/proprietary/vendor/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors@2.0-service.multihal-mediatek.rc \
@@ -926,7 +924,6 @@ PRODUCT_PACKAGES += \
     coful_lib64_hw_android.hardware.gnss@2.1-impl-mediatek \
     coful_lib64_hw_android.hardware.graphics.allocator@4.0-impl-mediatek \
     coful_lib64_hw_android.hardware.graphics.mapper@4.0-impl-mediatek \
-    coful_lib64_hw_android.hardware.memtrack@1.0-impl \
     coful_lib64_hw_android.hardware.renderscript@1.0-impl \
     coful_lib64_hw_android.hardware.sensors@2.X-subhal-mediatek \
     coful_lib64_hw_android.hardware.thermal@1.0-impl \
@@ -945,7 +942,6 @@ PRODUCT_PACKAGES += \
     coful_lib64_hw_libMcGatekeeper \
     coful_lib64_hw_libSoftGatekeeper \
     coful_lib64_hw_lights.mt6768 \
-    coful_lib64_hw_memtrack.default \
     coful_lib64_hw_motorola.hardware.camera.imgtuner@1.0-impl \
     coful_lib64_hw_motorola.hardware.sensorscalibrate@1.0-impl \
     coful_lib64_hw_sensors.mt6768 \
@@ -1516,7 +1512,6 @@ PRODUCT_PACKAGES += \
     coful_lib_hw_android.hardware.gatekeeper@1.0-impl \
     coful_lib_hw_android.hardware.graphics.allocator@4.0-impl-mediatek \
     coful_lib_hw_android.hardware.graphics.mapper@4.0-impl-mediatek \
-    coful_lib_hw_android.hardware.memtrack@1.0-impl \
     coful_lib_hw_android.hardware.renderscript@1.0-impl \
     coful_lib_hw_android.hardware.thermal@1.0-impl \
     coful_lib_hw_android.hardware.thermal@2.0-impl \
@@ -1532,7 +1527,6 @@ PRODUCT_PACKAGES += \
     coful_lib_hw_libMcGatekeeper \
     coful_lib_hw_libSoftGatekeeper \
     coful_lib_hw_lights.mt6768 \
-    coful_lib_hw_memtrack.default \
     coful_lib_hw_motorola.hardware.camera.imgtuner@1.0-impl \
     coful_lib_hw_motorola.hardware.sensorscalibrate@1.0-impl \
     coful_lib_hw_thermal_hal \
