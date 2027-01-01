@@ -6,15 +6,6 @@
 
 Pre-extracted vendor blobs from stock firmware `motorola/coful_g/coful:12/S3RWBS32.125-29-2-4-3/3c754f:user/release-keys`, carried forward from `lineage-23.2` for **Android 17 (`CP2A` / LineageOS 24.0)** bring-up.
 
-## Available Branches
-| Android | ROM | Vendor Tree Branch | Device Tree Branch |
-|---|---|---|---|
-| Android 13 | LineageOS 20.0 / crDroid 9 | `lineage-20` | `lineage-20`, `crdroid-9` |
-| Android 14 | LineageOS 21.0 / Evolution X 9.x | `lineage-21` | `lineage-21`, `evox-14` |
-| Android 15 | LineageOS 22.2 / Project Infinity-X 2.9 | `lineage-22.2` | `lineage-22.2`, `infinityx-15` |
-| Android 16 | LineageOS 23.2 / Project Infinity-X 3.12 | `lineage-23.2` | `lineage-23.2`, `infinityx-16` |
-| Android 17 | LineageOS 24.0 (WIP bring-up) | `lineage-24.0` | `lineage-24.0` |
-
 ## Compatible Device Tree Branch
 - [`lineage-24.0`](https://github.com/Gamehacker271/android_device_motorola_coful/tree/lineage-24.0) (LineageOS 24.0)
 
